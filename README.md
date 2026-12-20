@@ -65,7 +65,7 @@ Visualisasi-Data-Berbasis-Web/
 ## GitHub dan Vercel
 
 - Repository [jakijek/Visualisasi-Data-Berbasis-Web](https://github.com/jakijek/Visualisasi-Data-Berbasis-Web).
-- URL Vercel — *Menunggu deployment terverifikasi.*
+- URL produksi Vercel [Dashboard Penjualan UMKM F&B](https://visualisasi-data-berbasis-web.vercel.app/).
 
 Di Vercel, pilih **Add New → Project**, impor repository GitHub, dan gunakan branch produksi **main**. Gunakan **Other** sebagai Framework Preset, pertahankan Root Directory pada root repository, kosongkan Build Command, dan gunakan **.** untuk Output Directory. Setelah deploy, buka URL produksi dan periksa bahwa kedua berkas JSON di bawah `/data/` dapat dimuat. [Dokumentasi Vercel](https://vercel.com/docs/builds/configure-a-build)
 
