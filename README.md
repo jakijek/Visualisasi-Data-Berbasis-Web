@@ -1,6 +1,7 @@
 # Dashboard Penjualan UMKM F&B
 
-**Nama:** Muhammad Zaki Fauzan · **NIM:** 2311102084
+**Nama:** Muhammad Zaki Fauzan · 
+**NIM:** 2311102084
 
 Dashboard satu halaman untuk tugas individu mata kuliah Visualisasi Data Berbasis Web. Tujuannya membandingkan volume penjualan antar kategori produk, melihat perubahan nilai penjualan per bulan, dan mengetahui proporsi tiap kategori.
 
