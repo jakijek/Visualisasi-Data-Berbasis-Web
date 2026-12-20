@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dashboard penjualan satu UMKM F&B di Indonesia berdasarkan transaksi Januari–September 2025.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Dashboard Penjualan UMKM F&amp;B</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js" integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ" crossorigin="anonymous"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#utama">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        Visualisasi Data
+      </a>
+      <a class="header-link" href="#sumber-data">Sumber data <span aria-hidden="true">↘</span></a>
+    </div>
+  </header>
+
+  <main class="shell" id="utama">
+    <div class="intro">
+      <div>
+        <h1>Dashboard Penjualan <span>UMKM F&amp;B</span></h1>
+        <p>Tren penjualan dan komposisi produk dari transaksi di tiga gerai satu UMKM F&amp;B di Indonesia.</p>
+      </div>
+      <p class="period"><span class="period-dot" aria-hidden="true"></span>Januari–September 2025</p>
+    </div>
+
+    <p class="status" id="status" role="status" hidden>Memuat data penjualan…</p>
+    <noscript><p class="status error">Aktifkan JavaScript untuk memuat data dan menampilkan grafik.</p></noscript>
+
+    <div id="dashboard" hidden>
+      <dl class="metrics" aria-label="Ringkasan penjualan">
+        <div class="metric metric-primary">
+          <dt>Total penjualan</dt>
+          <dd id="total-sales"></dd>
+          <dd class="metric-note">Jumlah pembayaran, termasuk pajak</dd>
+        </div>
+        <div class="metric">
+          <dt>Transaksi</dt>
+          <dd id="receipt-count"></dd>
+          <dd class="metric-note">Struk unik dari <span id="outlet-count"></span> gerai</dd>
+        </div>
+        <div class="metric">
+          <dt>Item tercatat</dt>
+          <dd id="item-count"></dd>
+          <dd class="metric-note">Tersebar di <span id="category-count"></span> kategori produk</dd>
+        </div>
+      </dl>
+
+      <section class="panel trend-panel" aria-labelledby="trend-title">
+        <div class="panel-head trend-head">
+          <div>
+            <h2 id="trend-title">Tren penjualan bulanan</h2>
+            <p>Nilai penjualan dari seluruh gerai per bulan</p>
+          </div>
+          <div class="peak">
+            <p id="peak-caption"></p>
+            <p id="peak-value"></p>
+          </div>
+        </div>
+        <p class="axis-unit">Penjualan (Rp)</p>
+        <div class="plot trend-plot">
+          <canvas id="trend-chart" role="img" aria-label="Grafik garis nilai penjualan per bulan. Angka lengkap tersedia di bawah grafik."></canvas>
+        </div>
+        <details class="data-details">
+          <summary>Lihat data bulanan</summary>
+          <table>
+            <thead><tr><th scope="col">Bulan</th><th scope="col">Nilai penjualan</th></tr></thead>
+            <tbody id="monthly-data"></tbody>
+          </table>
+        </details>
+      </section>
+
+      <div class="category-grid">
+        <section class="panel" aria-labelledby="bar-title">
+          <div class="panel-head">
+            <h2 id="bar-title">Penjualan per kategori</h2>
+            <p>Jumlah item, diurutkan dari yang terbanyak</p>
+          </div>
+          <p class="axis-unit">Jumlah item</p>
+          <div class="plot bar-plot">
+            <canvas id="category-chart" role="img" aria-label="Grafik batang jumlah item untuk setiap kategori. Angka lengkap tersedia di legenda grafik komposisi."></canvas>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="pie-title">
+          <div class="panel-head">
+            <h2 id="pie-title">Komposisi penjualan</h2>
+            <p>Persentase tiap kategori dari seluruh item</p>
+          </div>
+          <div class="pie-layout">
+            <div class="plot pie-plot">
+              <canvas id="share-chart" role="img" aria-label="Grafik lingkaran proporsi item berdasarkan kategori. Angka lengkap tersedia di legenda."></canvas>
+            </div>
+            <ul class="legend" id="share-legend" aria-label="Legenda komposisi item"></ul>
+          </div>
+        </section>
+      </div>
+
+      <aside class="method" aria-labelledby="method-title">
+        <h2 id="method-title">Cara membaca grafik</h2>
+        <p>Nilai pembayaran dicatat per struk, termasuk pada struk yang memuat beberapa kategori. Grafik kategori memakai jumlah item dari daftar barang di struk, yang dicocokkan ke katalog menurut nama dan varian.</p>
+      </aside>
+    </div>
+
+    <footer class="source" id="sumber-data">
+      <div>
+        <h2>Sumber data</h2>
+        <p>Engel, Gaol, Kurniawan, dan Budiharto (2026). <cite>Anonymous Transactional Dataset</cite>, v2. Mendeley Data.</p>
+      </div>
+      <div class="source-links">
+        <a href="https://doi.org/10.17632/kcgf45y24m.2">DOI 10.17632/kcgf45y24m.2</a>
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
