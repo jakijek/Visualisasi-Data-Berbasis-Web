@@ -33,6 +33,16 @@ Artikel pendamping dataset mendokumentasikan nilai transaksi dalam IDR. Dashboar
 
 Total penjualan sembilan bulan adalah **Rp1.315.276.000**. Penjualan bulanan tertinggi tercatat pada Juni 2025 dengan **Rp182.769.000**. Kategori dengan item terbanyak adalah **Coffee** dengan **22.422 item (36,2%)**.
 
+## Tampilan dashboard
+
+### Desktop
+
+![Dashboard penjualan UMKM F&B pada layar desktop](screenshots/desktop.png)
+
+### Smartphone
+
+![Dashboard penjualan UMKM F&B pada layar smartphone](screenshots/smartphone.png)
+
 ## Teknologi dan struktur
 
 HTML5, CSS3, JavaScript Vanilla, Fetch API, JSON, dan Chart.js 4.5.1 dari CDN jsDelivr. Proyek berjalan sebagai situs statis.
